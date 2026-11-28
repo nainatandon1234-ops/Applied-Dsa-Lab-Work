@@ -197,8 +197,7 @@ After completing these assignments, students should be able to:
 
 ## 👩‍💻 Author
 
-**Niharika Tondon**
-
+- 👩‍💻 **Name:** Niharika Tondon
 - 🎓 **Degree:** B.Tech – Computer Science and Engineering
 - 🏛️ **University:** Invertis University, Bareilly
 - 📚 **Subject:** Applied Data Structures & Algorithms Lab
